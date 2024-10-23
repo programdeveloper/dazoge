@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@100..900&display=swap');
+*{
+	font-family: "Noto Sans Georgian", sans-serif;
+	font-optical-sizing: auto;
+	font-weight: <weight>;
+	font-style: normal;
+	font-variation-settings:
+	"wdth" 100;
+}
+.navbar-brand img{
+	min-height: 80px;
+}
+.gridcenter{
+	align-items: center;
+	display: grid;
+}
+.section-small{
+	min-height: 400px;
+	margin: 100px auto;
+}
+h1{
+	margin:0;
+	color: white;
+	text-align: center;
+}
+
+.section-big{
+	min-height: 630px;
+}
+.header-bg{
+	background: url("../images/01.jpg");
+	background-position: bottom;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.cofinance-bg{
+	background: url("../images/basegreen.jpg");
+	background-position: bottom;
+	text-align: center;
+}
+.oven-bg{
+	background: url("../images/ovenbg.jpg");
+	background-position: top;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.footer-bg{
+	background: url("../images/footerbg.png");
+	background-position: top;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+.feedback-bg{
+	background: url("../images/feedback.jpg");
+	background-position: top;
+	text-align: center;
+	margin-top:100px;
+	margin-bottom: -5px;
+}
+.whitebg{
+	background-color:white;
+	min-height: 500px ;
+	text-align: left;
+}
+
+.sliderCaption{
+	width: calc(100% - 800px);
+    margin: 0 auto;
+    text-align: center;
+}
+
+.sliderCaption p{
+	margin: 0;
+}
+
+.green{
+	color: #e2e659;
+}
+
+.darkgreen{
+	color: #6abe52;
+}
+.darkgreen span{
+	text-decoration: underline;
+	font-size: 150%;
+	line-height: 1;
+}
+.twogreen{
+	background-color:#e2e659;
+	color: #118442;
+	margin-top:7px;
+}
+
+.greenwhite{
+	background-color:#118442;
+	color: #fff;
+}
