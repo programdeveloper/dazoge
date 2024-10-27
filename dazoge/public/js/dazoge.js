@@ -15,3 +15,10 @@ function pic() {
     });
 }
 pic();
+
+if(window.location.hash) {
+      var hash = window.location.hash.substring(1);
+      $(document.body).animate({
+          'scrollTop':   $('#' + hash).offset().top
+      }, 2000);
+}

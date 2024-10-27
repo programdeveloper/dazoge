@@ -2,7 +2,6 @@
 *{
 	font-family: "Noto Sans Georgian", sans-serif;
 	font-optical-sizing: auto;
-	font-weight: <weight>;
 	font-style: normal;
 	font-variation-settings:
 	"wdth" 100;
@@ -27,6 +26,12 @@ h1{
 .section-big{
 	min-height: 630px;
 }
+.footer-section{
+	min-height: 150px;
+	display: flex;
+	align-items:center;
+	margin-top: -5px;
+}
 .header-bg{
 	background: url("../images/01.jpg");
 	background-position: bottom;
@@ -44,6 +49,7 @@ h1{
 	background-position: top;
 	background-repeat: no-repeat;
 	background-size: cover;
+	padding: 50px 0;
 }
 
 .footer-bg{
@@ -66,13 +72,28 @@ h1{
 }
 
 .sliderCaption{
-	width: calc(100% - 800px);
     margin: 0 auto;
     text-align: center;
+}
+.sliderCaption img{
+	width: calc(100% - 200px);
 }
 
 .sliderCaption p{
 	margin: 0;
+}
+.greenbtn-wrap{
+	margin-top: 30px;
+}
+.greenbtn{
+	background: #6abe52;
+	color: white;
+	border-radius: 5px;
+	padding: 15px 20px;
+}
+.greenbtn:hover{
+	text-decoration: none;
+	color: white;
 }
 
 .green{
@@ -81,6 +102,7 @@ h1{
 
 .darkgreen{
 	color: #6abe52;
+	margin-top: 0;
 }
 .darkgreen span{
 	text-decoration: underline;
@@ -96,4 +118,42 @@ h1{
 .greenwhite{
 	background-color:#118442;
 	color: #fff;
+}
+.choosemodel{
+	width: 400px;
+}
+
+.oven{
+	background: white;
+	text-align: center;
+	margin: 15px;
+	max-width: 30%;
+}
+.viewoven{
+	background: url('/assets/dazoge/images/btnbgwhite.png');
+	width: 44px;
+	height: 45px;
+	margin-bottom: -28px;
+	display: inline-block;
+}
+.viewoven:hover{
+	background: url('/assets/dazoge/images/btnbg.png');
+}
+.steps{
+	text-align: center;
+	margin: 15px;
+	max-width: 30%;
+}
+.step{
+	background: white;
+	display: grid;
+	align-items:center;
+	width: 80%;
+	min-height: 200px;
+	margin: -20px auto;
+	border-radius: 5px;
+}
+
+.pros div{
+	padding: 10px 0px;
 }
