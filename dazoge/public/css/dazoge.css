@@ -12,10 +12,16 @@
 .gridcenter{
 	align-items: center;
 	display: grid;
+	align-content: center;
 }
 .section-small{
 	min-height: 400px;
+}
+.mr-top{
 	margin: 100px auto;
+}
+.mr-small{
+	margin: 25px auto;
 }
 h1{
 	margin:0;
@@ -102,7 +108,6 @@ h1{
 
 .darkgreen{
 	color: #6abe52;
-	margin-top: 0;
 }
 .darkgreen span{
 	text-decoration: underline;
@@ -129,6 +134,7 @@ h1{
 	margin: 15px;
 	max-width: 30%;
 }
+
 .viewoven{
 	background: url('/assets/dazoge/images/btnbgwhite.png');
 	width: 44px;
@@ -156,4 +162,8 @@ h1{
 
 .pros div{
 	padding: 10px 0px;
+}
+
+.text-bold{
+	font-weight: bold;
 }
