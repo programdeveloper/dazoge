@@ -135,6 +135,10 @@ h1{
 	max-width: 30%;
 }
 
+.oven img{
+	height: 420px;
+}
+
 .viewoven{
 	background: url('/assets/dazoge/images/btnbgwhite.png');
 	width: 44px;
