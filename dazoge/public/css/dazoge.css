@@ -140,14 +140,14 @@ h1{
 }
 
 .viewoven{
-	background: url('/assets/dazoge/images/btnbgwhite.png');
+	background: url('/assets/dazoge/images/btnbg.png');
 	width: 44px;
 	height: 45px;
 	margin-bottom: -28px;
 	display: inline-block;
 }
 .viewoven:hover{
-	background: url('/assets/dazoge/images/btnbg.png');
+	background: url('/assets/dazoge/images/btnbgwhite.png');
 }
 .steps{
 	text-align: center;
@@ -170,4 +170,8 @@ h1{
 
 .text-bold{
 	font-weight: bold;
+}
+
+.nav-link img{
+	width: 170px;
 }
