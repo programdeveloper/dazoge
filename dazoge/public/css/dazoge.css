@@ -175,3 +175,22 @@ h1{
 .nav-link img{
 	width: 170px;
 }
+
+.details{
+	border-bottom: 1px solid white;
+	padding: 10px;
+	font-size: 125%;
+}
+/* On screens that are 576px or less, set the background color to olive */
+@media screen and (max-width: 576px) {
+ .sliderCaption img{
+ 	width: 100%;
+ }
+ .oven{
+ 	max-width: 94%;
+ 	margin: 13px;
+ }
+ .choosemodel{
+ 	width: 250px;
+ }
+}
