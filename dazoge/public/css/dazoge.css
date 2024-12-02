@@ -136,7 +136,7 @@ h1{
 }
 
 .oven img{
-	height: 420px;
+	height: 380px;
 }
 
 .viewoven{
@@ -180,6 +180,9 @@ h1{
 	border-bottom: 1px solid white;
 	padding: 10px;
 	font-size: 125%;
+}
+.navbar{
+	height: unset;
 }
 /* On screens that are 576px or less, set the background color to olive */
 @media screen and (max-width: 576px) {
