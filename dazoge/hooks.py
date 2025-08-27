@@ -1,6 +1,6 @@
 app_name = "dazoge"
 app_title = "Dazoge"
-app_publisher = "David Khukhua"
+app_publisher = "Daviti Khukhua"
 app_description = "dazoge tye da finanssebi"
 app_email = "info@dazoge.org"
 app_license = "mit"
