@@ -39,33 +39,35 @@ h1{
 	margin-top: -5px;
 }
 .header-bg{
-	background: url("../images/01.jpg");
+	/*background: url("../images/01.jpg");*/
 	background-position: bottom;
 	background-repeat: no-repeat;
 	background-size: cover;
 }
 
 .cofinance-bg{
-	background: url("../images/basegreen.jpg");
+	/*background: url("../images/basegreen.jpg");*/
 	background-position: bottom;
 	text-align: center;
 }
 .oven-bg{
-	background: url("../images/ovenbg.jpg");
+	/*background: url("../images/ovenbg.jpg");*/
+	background-color: #f4f3ef;
 	background-position: top;
 	background-repeat: no-repeat;
 	background-size: cover;
-	padding: 50px 0;
+	padding: 25px 0;
 }
 
 .footer-bg{
-	background: url("../images/footerbg.png");
+	/*background: url("../images/footerbg.png");*/
+	background-color: #353431;
 	background-position: top;
 	background-repeat: no-repeat;
 	background-size: cover;
 }
 .feedback-bg{
-	background: url("../images/feedback.jpg");
+	/*background: url("../images/feedback.jpg");*/
 	background-position: top;
 	text-align: center;
 	margin-top:100px;
@@ -76,7 +78,9 @@ h1{
 	min-height: 500px ;
 	text-align: left;
 }
-
+.manufacturer-logo{
+	max-height: 80px;
+}
 .sliderCaption{
     margin: 0 auto;
     text-align: center;
@@ -133,6 +137,7 @@ h1{
 	text-align: center;
 	margin: 15px;
 	max-width: 30%;
+	border-radius: 25px;
 }
 
 .oven img{
