@@ -1,0 +1,105 @@
+{
+ "doctype": "DocType",
+ "name": "Dazoge Manufacturer",
+ "module": "Dazoge",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "დასახელება",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "slug",
+   "fieldtype": "Data",
+   "label": "Slug (URL)",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1,
+   "description": "მაგ: prometheus — გამოიყენება მისამართში /manufacturers/prometheus"
+  },
+  {
+   "fieldname": "published",
+   "fieldtype": "Check",
+   "label": "გამოქვეყნებულია",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sort_order",
+   "fieldtype": "Int",
+   "label": "რიგითობა",
+   "default": "0",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "card_image",
+   "fieldtype": "Attach Image",
+   "label": "ბარათის სურათი (მთავარ გვერდზე)"
+  },
+  {
+   "fieldname": "logo",
+   "fieldtype": "Attach Image",
+   "label": "ლოგო (მწარმოებლის გვერდზე)"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "ტელეფონი"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "მისამართი"
+  },
+  {
+   "fieldname": "website",
+   "fieldtype": "Data",
+   "label": "ვებ-გვერდი"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "აღწერა"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "autoname": "field:slug",
+ "naming_rule": "By fieldname",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Website Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  }
+ ],
+ "track_changes": 1,
+ "title_field": "title",
+ "search_fields": "title,slug"
+}

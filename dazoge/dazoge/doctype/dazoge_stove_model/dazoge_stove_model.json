@@ -1,0 +1,157 @@
+{
+ "doctype": "DocType",
+ "name": "Dazoge Stove Model",
+ "module": "Dazoge",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "manufacturer",
+   "fieldtype": "Link",
+   "label": "მწარმოებელი",
+   "options": "Dazoge Manufacturer",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "code",
+   "fieldtype": "Data",
+   "label": "მოდელის კოდი",
+   "reqd": 1,
+   "in_list_view": 1,
+   "description": "მაგ: A12, K5 ან ERGONOMI"
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "სათაური",
+   "read_only": 1
+  },
+  {
+   "fieldname": "slug",
+   "fieldtype": "Data",
+   "label": "Slug (URL)",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "published",
+   "fieldtype": "Check",
+   "label": "გამოქვეყნებულია",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sort_order",
+   "fieldtype": "Int",
+   "label": "რიგითობა",
+   "default": "0"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "price",
+   "fieldtype": "Currency",
+   "label": "ფასი თანადაფინანსებით (₾)",
+   "reqd": 1,
+   "in_list_view": 1,
+   "precision": "0"
+  },
+  {
+   "fieldname": "old_price",
+   "fieldtype": "Currency",
+   "label": "ძველი ფასი (₾)",
+   "precision": "0"
+  },
+  {
+   "fieldname": "section_photos",
+   "fieldtype": "Section Break",
+   "label": "ფოტოები"
+  },
+  {
+   "fieldname": "card_image",
+   "fieldtype": "Attach Image",
+   "label": "ფოტო სიაში (ბარათზე)"
+  },
+  {
+   "fieldname": "card_box_x",
+   "fieldtype": "Float",
+   "label": "ბარათის ფოტო: მარცხნიდან (%)",
+   "precision": "3"
+  },
+  {
+   "fieldname": "card_box_y",
+   "fieldtype": "Float",
+   "label": "ბარათის ფოტო: ზემოდან (%)",
+   "precision": "3"
+  },
+  {
+   "fieldname": "card_box_w",
+   "fieldtype": "Float",
+   "label": "ბარათის ფოტო: სიგანე (%)",
+   "precision": "3"
+  },
+  {
+   "fieldname": "photos",
+   "fieldtype": "Table",
+   "label": "ფოტოები",
+   "options": "Dazoge Stove Photo"
+  },
+  {
+   "fieldname": "section_specs",
+   "fieldtype": "Section Break",
+   "label": "მახასიათებლები"
+  },
+  {
+   "fieldname": "specs",
+   "fieldtype": "Table",
+   "label": "მახასიათებლები",
+   "options": "Dazoge Stove Spec"
+  },
+  {
+   "fieldname": "section_desc",
+   "fieldtype": "Section Break",
+   "label": "აღწერა"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "დამატებითი აღწერა"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "autoname": "field:slug",
+ "naming_rule": "By fieldname",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Website Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  }
+ ],
+ "track_changes": 1,
+ "title_field": "title",
+ "search_fields": "code,manufacturer"
+}

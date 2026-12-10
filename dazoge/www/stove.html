@@ -1,0 +1,43 @@
+{% extends "dazoge/templates/dazoge_base.html" %}
+
+{% block dz_content %}
+<section class="dz-section dz-beige">
+	<div class="dz-wrap">
+		<div class="dz-pagehead">
+			<a class="dz-h-man" href="/manufacturers/{{ manufacturer.slug }}">{{ manufacturer.title }}</a>
+			{% if manufacturer.logo %}<img class="dz-pagehead-logo" src="{{ manufacturer.logo }}" alt="" aria-hidden="true">{% endif %}
+		</div>
+
+		<div class="dz-showcase">
+			{% set n = model.photos | length %}
+			{% for p in model.photos %}{% if p.box_w %}
+			<img src="{{ p.image }}" alt="{{ model.title }}" style="left:{{ p.box_x }}%;top:{{ p.box_y }}%;width:{{ p.box_w }}%" loading="{{ 'eager' if loop.first else 'lazy' }}">
+			{% else %}
+			<img src="{{ p.image }}" alt="{{ model.title }}" style="left:{{ 3 + loop.index0 * (94 / n) }}%;top:6%;width:{{ 94 / n - 2 }}%" loading="{{ 'eager' if loop.first else 'lazy' }}">
+			{% endif %}{% endfor %}
+			<h1 class="dz-model-title">{{ model.title.replace(' - ', ' ') }}</h1>
+			<div class="dz-price dz-price-big{{ ' dz-price-4' if model.price >= 1000 else '' }}"><b>{{ model.price | int }}₾</b></div>
+		</div>
+
+		<p class="dz-note">
+			<strong>პენსიონერებისა და სპეციალური საჭიროების მქონე პირებისთვის</strong> მოქმედებს
+			<strong>75%-იანი</strong> თანადაფინანსება (არაუმეტეს 300₾). სპეციალური საჭიროების მქონე პირთა
+			ჩამონათვალის სანახავად იხილეთ ბმული: <a href="/cofinance#list">თანადაფინანსება</a>
+		</p>
+
+		<div class="dz-info">
+			<dl class="dz-specs">
+				{% for s in specs %}<div><dt>{{ s.label }}:</dt> <dd>{{ s.value }}</dd></div>{% endfor %}
+			</dl>
+			<dl class="dz-contact">
+				<div class="dz-contact-h">საკონტაქტო ინფორმაცია</div>
+				{% if manufacturer.website %}<div><dt>ვებ-გვერდი:</dt> <dd><a href="https://{{ manufacturer.website.replace('https://', '').replace('http://', '') }}" target="_blank" rel="noopener">{{ manufacturer.website }}</a></dd></div>{% endif %}
+				{% if manufacturer.address %}<div><dt>მისამართი:</dt> <dd>{{ manufacturer.address }}</dd></div>{% endif %}
+				{% if manufacturer.phone %}<div><dt>ტელეფონი:</dt> <dd><a href="tel:{{ manufacturer.phone.replace(' ', '') }}">{{ manufacturer.phone }}</a></dd></div>{% endif %}
+			</dl>
+		</div>
+
+		<a class="dz-btn dz-btn-green dz-btn-sm" href="/apply?model={{ model.name }}">შეავსე განაცხადი</a>
+	</div>
+</section>
+{% endblock %}

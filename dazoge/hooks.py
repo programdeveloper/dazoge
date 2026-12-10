@@ -29,8 +29,8 @@ app_license = "mit"
 # app_include_js = "/assets/dazoge/js/dazoge.js"
 
 # include js, css files in header of web template
-web_include_css = ["desk.bundle.css","/assets/dazoge/css/dazoge.css"]
-web_include_js = ["/assets/dazoge/js/dazoge.js", "controls.bundle.js","dialog.bundle.js"]
+web_include_css = ["/assets/dazoge/css/dazoge.css"]
+web_include_js = ["/assets/dazoge/js/dazoge.js"]
 
 # include custom scss in every website theme (without file extension ".scss")
 # website_theme_scss = "dazoge/public/scss/website"
@@ -63,6 +63,16 @@ web_include_js = ["/assets/dazoge/js/dazoge.js", "controls.bundle.js","dialog.bu
 # role_home_page = {
 # 	"Role": "home_page"
 # }
+
+# Public site routes
+# ------------------
+website_route_rules = [
+	{"from_route": "/manufacturers/<manufacturer>", "to_route": "manufacturer"},
+	{"from_route": "/manufacturers/<manufacturer>/<model>", "to_route": "stove"},
+]
+
+# Starting catalogue (fills an empty database once, never overwrites edits)
+after_migrate = ["dazoge.setup.seed.run"]
 
 # Generators
 # ----------

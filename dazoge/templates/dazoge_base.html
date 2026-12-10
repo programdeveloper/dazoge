@@ -1,0 +1,39 @@
+{% extends "templates/web.html" %}
+
+{#
+	Shared page frame for the dazoge.org public pages: header, content, footer.
+	It replaces Frappe's default navbar and footer completely.
+	Pages use:  {% extends "dazoge/templates/dazoge_base.html" %}  and fill  {% block dz_content %}.
+#}
+
+{% block content %}
+<div class="dz-site">
+	<header class="dz-header">
+		<div class="dz-wrap dz-header-inner">
+			<a class="dz-logo" href="/" aria-label="დაზოგე ტყე და ფინანსები">
+				<img src="/assets/dazoge/images/logo-stove.svg" alt="" width="80" height="93">
+			</a>
+			<nav class="dz-nav" aria-label="მთავარი მენიუ">
+				<a href="/#manufacturers" class="dz-nav-a dz-nav-1{% if active == 'manufacturers' %} is-active{% endif %}"><span>მწარმოებლები</span></a>
+				<a href="/cofinance" class="dz-nav-a dz-nav-2{% if active == 'cofinance' %} is-active{% endif %}"><span>თანადაფინანსება</span></a>
+				<a href="#dz-contact" class="dz-nav-a dz-nav-3"><span>კონტაქტი</span></a>
+			</nav>
+		</div>
+	</header>
+
+	<main class="dz-main">
+		{% block dz_content %}{% endblock %}
+	</main>
+
+	<footer class="dz-footer" id="dz-contact">
+		<div class="dz-wrap dz-footer-inner">
+			<img class="dz-wordmark" src="/assets/dazoge/images/dazoge.svg" alt="დაზოგე ტყე" width="667" height="96">
+			<div class="dz-footer-contact">
+				<a class="dz-social" href="https://www.facebook.com/ecovision.ge" target="_blank" rel="noopener" aria-label="Facebook">
+					<img src="/assets/dazoge/images/facebook.svg" alt="" width="54" height="54">
+				</a>
+			</div>
+		</div>
+	</footer>
+</div>
+{% endblock %}

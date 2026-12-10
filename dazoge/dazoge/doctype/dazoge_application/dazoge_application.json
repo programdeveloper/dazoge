@@ -1,0 +1,114 @@
+{
+ "doctype": "DocType",
+ "name": "Dazoge Application",
+ "module": "Dazoge",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "DZG-.YYYY.-",
+   "default": "DZG-.YYYY.-",
+   "hidden": 1
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "სახელი, გვარი",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "personal_id",
+   "fieldtype": "Data",
+   "label": "პირადი ნომერი",
+   "reqd": 1
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "ტელეფონი",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "ელფოსტა",
+   "options": "Email"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "კატეგორია",
+   "options": "პენსიონერი\nგამყოფი ხაზის მიმდებარე სოფლის მაცხოვრებელი\nსოციალური მომსახურების სააგენტოს ბენეფიციარი\nდევნილი / ეკომიგრანტი\nსახელმწიფო პენსია / სუბსიდია\nშეზღუდული შესაძლებლობის მქონე პირი\nმაღალმთიან დასახლებაში მუდმივად მცხოვრები\nსხვა (მიუთითეთ კომენტარში)\nარცერთი — 50%-იანი თანადაფინანსება",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "manufacturer",
+   "fieldtype": "Link",
+   "label": "მწარმოებელი",
+   "options": "Dazoge Manufacturer",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "model",
+   "fieldtype": "Link",
+   "label": "მოდელი",
+   "options": "Dazoge Stove Model"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "სტატუსი",
+   "options": "ახალი\nდაკავშირებულია\nდამტკიცებულია\nუარყოფილია",
+   "default": "ახალი",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "section_more",
+   "fieldtype": "Section Break",
+   "label": "დამატებითი"
+  },
+  {
+   "fieldname": "comment",
+   "fieldtype": "Small Text",
+   "label": "კომენტარი"
+  },
+  {
+   "fieldname": "consent",
+   "fieldtype": "Check",
+   "label": "პერსონალური მონაცემების დამუშავებაზე თანხმობა"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "autoname": "naming_series:",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "track_changes": 1,
+ "title_field": "full_name",
+ "search_fields": "full_name,phone",
+ "is_submittable": 0
+}

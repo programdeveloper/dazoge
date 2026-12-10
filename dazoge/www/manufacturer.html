@@ -1,0 +1,24 @@
+{% extends "dazoge/templates/dazoge_base.html" %}
+
+{% block dz_content %}
+<section class="dz-section dz-beige">
+	<div class="dz-wrap">
+		<div class="dz-pagehead">
+			<h1 class="dz-h-man">{{ manufacturer.title }}</h1>
+			{% if manufacturer.logo %}<img class="dz-pagehead-logo" src="{{ manufacturer.logo }}" alt="" aria-hidden="true">{% endif %}
+		</div>
+		<div class="dz-grid dz-grid-3">
+			{% for m in models %}
+			<a class="dz-card dz-card-model" href="/manufacturers/{{ manufacturer.slug }}/{{ m.code | lower }}">
+				<span class="dz-card-title">{{ m.title }}</span>
+				{% if m.photo %}<img class="dz-card-pic" src="{{ m.photo }}" alt="{{ m.title }}" loading="lazy"{% if m.card_box_w %} style="left:{{ m.card_box_x }}%;top:{{ m.card_box_y }}%;width:{{ m.card_box_w }}%"{% endif %}>{% endif %}
+				<span class="dz-card-prices">
+					{% if m.old_price %}<s class="dz-old">{{ m.old_price | int }}₾</s>{% endif %}
+					<span class="dz-price{{ ' dz-price-4' if m.price >= 1000 else '' }}"><b>{{ m.price | int }}₾</b></span>
+				</span>
+			</a>
+			{% endfor %}
+		</div>
+	</div>
+</section>
+{% endblock %}

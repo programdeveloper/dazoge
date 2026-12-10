@@ -1,0 +1,3884 @@
+{
+ "manufacturers": [
+  {
+   "slug": "nugzar-elbakidze",
+   "title": "ი/მ ნუგზარ ელბაქიძე",
+   "order": 1,
+   "phone": "551303302",
+   "address": "ხაშური, სოფ. ოსიაური",
+   "website": ""
+  },
+  {
+   "slug": "nikoloz-shelia",
+   "title": "ი/მ ნიკოლოზ შელია",
+   "order": 2,
+   "phone": "577603369",
+   "address": "ზუგდიდი, სოფ. ჭითაწყარი",
+   "website": ""
+  },
+  {
+   "slug": "levan-nikuradze",
+   "title": "ი/მ ლევან ნიკურაძე",
+   "order": 3,
+   "phone": "558177337",
+   "address": "სამტრედია,",
+   "website": ""
+  },
+  {
+   "slug": "boris-abuladze",
+   "title": "ი/მ ბორის აბულაძე",
+   "order": 4,
+   "phone": "593102078",
+   "address": "ბათუმი, გაგარინის ქ. N3",
+   "website": ""
+  },
+  {
+   "slug": "prometheus",
+   "title": "ი/მ ავთანდილ ბიწაძე (პრომეთე)",
+   "order": 5,
+   "phone": "599 15 27 05",
+   "address": "თბილისი, მუხიანი,",
+   "website": ""
+  },
+  {
+   "slug": "aironplusi",
+   "title": "ი/მ ავთანდილ ბიწაძე (აირონპლუსი)",
+   "order": 6,
+   "phone": "592 417 417",
+   "address": "ახმეტა, სანაპიროს ქ.8",
+   "website": "ironplus.ge"
+  },
+  {
+   "slug": "eskoes",
+   "title": "ესკოეს",
+   "order": 7,
+   "phone": "599 532 696",
+   "address": "ბაზალეთი ტბა",
+   "website": "escos.ge"
+  }
+ ],
+ "models": [
+  {
+   "man": "nugzar-elbakidze",
+   "code": "A12",
+   "price": 350,
+   "old_price": 650,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "75 X 50 X 66სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8.2 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8.2 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": "81.70%"
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-a12-1.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-a12-2.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-a12-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -1.804,
+     10.53,
+     39.918
+    ],
+    [
+     29.734,
+     12.803,
+     39.665
+    ],
+    [
+     62.044,
+     8.848,
+     44.316
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nugzar-elbakidze-a12-card.webp",
+   "card_layout": [
+    -9.56,
+    12.37,
+    119.12
+   ]
+  },
+  {
+   "man": "nugzar-elbakidze",
+   "code": "B12",
+   "price": 400,
+   "old_price": 700,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "75 X 51 X 47 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-b12-1.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-b12-2.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-b12-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -3.867,
+     11.879,
+     40.519
+    ],
+    [
+     36.437,
+     10.227,
+     26.266
+    ],
+    [
+     68.835,
+     -4.0,
+     28.171
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nugzar-elbakidze-b12-card.webp",
+   "card_layout": [
+    15.279,
+    -4.188,
+    76.135
+   ]
+  },
+  {
+   "man": "nugzar-elbakidze",
+   "code": "C12",
+   "price": 350,
+   "old_price": 650,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "75 X 55 X 67 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": "81.70%"
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-c12-1.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-c12-2.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-c12-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -3.405,
+     9.242,
+     40.684
+    ],
+    [
+     31.867,
+     10.227,
+     36.266
+    ],
+    [
+     63.329,
+     11.515,
+     39.911
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nugzar-elbakidze-c12-card.webp",
+   "card_layout": [
+    -7.658,
+    12.37,
+    119.12
+   ]
+  },
+  {
+   "man": "nugzar-elbakidze",
+   "code": "F12",
+   "price": 350,
+   "old_price": 650,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "65 X 49 X 75 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-f12-1.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-f12-2.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-f12-3.webp"
+   ],
+   "photo_layout": [
+    [
+     1.108,
+     1.5,
+     34.171
+    ],
+    [
+     30.095,
+     4.561,
+     43.361
+    ],
+    [
+     57.051,
+     6.0,
+     52.589
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nugzar-elbakidze-f12-card.webp",
+   "card_layout": [
+    5.68,
+    5.99,
+    88.64
+   ]
+  },
+  {
+   "man": "nugzar-elbakidze",
+   "code": "K15",
+   "price": 700,
+   "old_price": 1000,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "57 X 92 X 77 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": "81.70%"
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-k15-1.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-k15-2.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-k15-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -4.975,
+     6.212,
+     47.114
+    ],
+    [
+     29.0,
+     11.197,
+     40.861
+    ],
+    [
+     62.854,
+     11.197,
+     40.861
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nugzar-elbakidze-k15-card.webp",
+   "card_layout": [
+    -11.636,
+    11.338,
+    120.444
+   ]
+  },
+  {
+   "man": "nugzar-elbakidze",
+   "code": "L16",
+   "price": 400,
+   "old_price": 700,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "51 X 80 X 67 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-l16-1.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-l16-2.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-l16-3.webp"
+   ],
+   "photo_layout": [
+    [
+     3.608,
+     -7.924,
+     31.177
+    ],
+    [
+     36.462,
+     -7.924,
+     33.095
+    ],
+    [
+     64.57,
+     15.212,
+     39.076
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nugzar-elbakidze-l16-card.webp",
+   "card_layout": [
+    5.139,
+    -11.849,
+    89.723
+   ]
+  },
+  {
+   "man": "nugzar-elbakidze",
+   "code": "M17",
+   "price": 250,
+   "old_price": 500,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "46 X 60 X 71 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-m17-1.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-m17-2.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-m17-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -7.285,
+     9.591,
+     48.184
+    ],
+    [
+     26.759,
+     11.818,
+     46.481
+    ],
+    [
+     57.171,
+     8.455,
+     49.614
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nugzar-elbakidze-m17-card.webp",
+   "card_layout": [
+    -13.612,
+    11.875,
+    127.223
+   ]
+  },
+  {
+   "man": "nugzar-elbakidze",
+   "code": "N18",
+   "price": 225,
+   "old_price": 450,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "42 X 60 X 65 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.2 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.2 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-n18-1.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-n18-2.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-n18-3.webp"
+   ],
+   "photo_layout": [
+    [
+     3.316,
+     -12.621,
+     32.867
+    ],
+    [
+     28.804,
+     11.379,
+     45.943
+    ],
+    [
+     67.494,
+     -7.273,
+     30.848
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nugzar-elbakidze-n18-card.webp",
+   "card_layout": [
+    6.923,
+    -6.824,
+    86.154
+   ]
+  },
+  {
+   "man": "nugzar-elbakidze",
+   "code": "P19",
+   "price": 250,
+   "old_price": 500,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "45 X 65 X 65 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.2 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.2 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-p19-1.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-p19-2.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-p19-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -6.07,
+     4.97,
+     49.038
+    ],
+    [
+     36.158,
+     -4.758,
+     28.513
+    ],
+    [
+     66.367,
+     8.424,
+     33.835
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nugzar-elbakidze-p19-card.webp",
+   "card_layout": [
+    13.712,
+    -1.202,
+    76.38
+   ]
+  },
+  {
+   "man": "nugzar-elbakidze",
+   "code": "R20",
+   "price": 225,
+   "old_price": 450,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "45 X 50 X 68 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.3 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.3 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-r20-1.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-r20-2.webp",
+    "/assets/dazoge/catalog/models/nugzar-elbakidze-r20-3.webp"
+   ],
+   "photo_layout": [
+    [
+     2.911,
+     -7.0,
+     28.475
+    ],
+    [
+     36.816,
+     -6.47,
+     26.367
+    ],
+    [
+     67.19,
+     -5.606,
+     29.57
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nugzar-elbakidze-r20-card.webp",
+   "card_layout": [
+    10.264,
+    -1.68,
+    75.828
+   ]
+  },
+  {
+   "man": "nikoloz-shelia",
+   "code": "A10",
+   "price": 300,
+   "old_price": 600,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "65 × 45 × 63 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.7 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.7 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": "76.60%"
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nikoloz-shelia-a10-1.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-a10-2.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-a10-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -1.842,
+     14.318,
+     40.462
+    ],
+    [
+     31.848,
+     17.636,
+     36.304
+    ],
+    [
+     59.5,
+     11.106,
+     43.475
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nikoloz-shelia-a10-card.webp",
+   "card_layout": [
+    -11.587,
+    13.553,
+    112.595
+   ]
+  },
+  {
+   "man": "nikoloz-shelia",
+   "code": "B10",
+   "price": 300,
+   "old_price": 600,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "65 × 46 × 64 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nikoloz-shelia-b10-1.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-b10-2.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-b10-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -5.329,
+     3.03,
+     51.222
+    ],
+    [
+     30.31,
+     5.818,
+     44.354
+    ],
+    [
+     58.399,
+     5.818,
+     49.506
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nikoloz-shelia-b10-card.webp",
+   "card_layout": [
+    -3.769,
+    13.494,
+    108.545
+   ]
+  },
+  {
+   "man": "nikoloz-shelia",
+   "code": "C10",
+   "price": 400,
+   "old_price": 700,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "81 × 54 × 67 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nikoloz-shelia-c10-1.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-c10-2.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-c10-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -5.234,
+     2.318,
+     47.513
+    ],
+    [
+     29.228,
+     4.606,
+     42.38
+    ],
+    [
+     59.665,
+     3.288,
+     46.285
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nikoloz-shelia-c10-card.webp",
+   "card_layout": [
+    -6.427,
+    13.126,
+    109.8
+   ]
+  },
+  {
+   "man": "nikoloz-shelia",
+   "code": "F10",
+   "price": 250,
+   "old_price": 500,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "68 × 41 × 62 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nikoloz-shelia-f10-1.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-f10-2.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-f10-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -1.082,
+     9.576,
+     42.715
+    ],
+    [
+     31.025,
+     9.288,
+     38.785
+    ],
+    [
+     59.019,
+     7.939,
+     44.766
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nikoloz-shelia-f10-card.webp",
+   "card_layout": [
+    -6.527,
+    14.303,
+    115.714
+   ]
+  },
+  {
+   "man": "nikoloz-shelia",
+   "code": "K10",
+   "price": 325,
+   "old_price": 625,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "66 × 49 × 63 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nikoloz-shelia-k10-1.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-k10-2.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-k10-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -5.835,
+     8.379,
+     45.918
+    ],
+    [
+     30.19,
+     12.045,
+     39.62
+    ],
+    [
+     59.538,
+     10.227,
+     41.905
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nikoloz-shelia-k10-card.webp",
+   "card_layout": [
+    -4.507,
+    15.96,
+    116.103
+   ]
+  },
+  {
+   "man": "nikoloz-shelia",
+   "code": "L10",
+   "price": 900,
+   "old_price": 1200,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "60 × 90 × 78 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nikoloz-shelia-l10-1.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-l10-2.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-l10-3.webp"
+   ],
+   "photo_layout": [
+    [
+     0.791,
+     12.045,
+     37.532
+    ],
+    [
+     33.557,
+     11.909,
+     35.5
+    ],
+    [
+     61.722,
+     11.909,
+     39.146
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nikoloz-shelia-l10-card.webp",
+   "card_layout": [
+    -5.378,
+    14.212,
+    113.88
+   ]
+  },
+  {
+   "man": "nikoloz-shelia",
+   "code": "M10",
+   "price": 350,
+   "old_price": 650,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "80 × 50 × 70 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8.3 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8.3 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nikoloz-shelia-m10-1.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-m10-2.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-m10-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -2.658,
+     12.061,
+     43.411
+    ],
+    [
+     34.956,
+     -5.545,
+     30.918
+    ],
+    [
+     62.228,
+     12.061,
+     43.411
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nikoloz-shelia-m10-card.webp",
+   "card_layout": [
+    6.458,
+    1.104,
+    79.903
+   ]
+  },
+  {
+   "man": "nikoloz-shelia",
+   "code": "N10",
+   "price": 350,
+   "old_price": 650,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "79 × 50 × 69 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.8 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.8 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nikoloz-shelia-n10-1.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-n10-2.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-n10-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -3.835,
+     8.091,
+     42.652
+    ],
+    [
+     32.772,
+     12.667,
+     36.924
+    ],
+    [
+     62.81,
+     12.667,
+     40.69
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nikoloz-shelia-n10-card.webp",
+   "card_layout": [
+    3.387,
+    17.691,
+    100.0
+   ]
+  },
+  {
+   "man": "nikoloz-shelia",
+   "code": "P10",
+   "price": 325,
+   "old_price": 625,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "67 × 48 × 64 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8.2 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8.2 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/nikoloz-shelia-p10-1.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-p10-2.webp",
+    "/assets/dazoge/catalog/models/nikoloz-shelia-p10-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -1.753,
+     14.197,
+     41.81
+    ],
+    [
+     32.772,
+     12.667,
+     36.924
+    ],
+    [
+     60.101,
+     12.667,
+     42.601
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/nikoloz-shelia-p10-card.webp",
+   "card_layout": [
+    -0.742,
+    17.007,
+    108.613
+   ]
+  },
+  {
+   "man": "levan-nikuradze",
+   "code": "A11",
+   "price": 275,
+   "old_price": 550,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "51 × 50 × 76 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.6 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.6 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": "76.20%"
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/levan-nikuradze-a11-1.webp",
+    "/assets/dazoge/catalog/models/levan-nikuradze-a11-2.webp",
+    "/assets/dazoge/catalog/models/levan-nikuradze-a11-3.webp"
+   ],
+   "photo_layout": [
+    [
+     6.962,
+     -2.591,
+     25.652
+    ],
+    [
+     37.949,
+     -6.939,
+     27.468
+    ],
+    [
+     68.392,
+     -13.455,
+     29.57
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/levan-nikuradze-a11-card.webp",
+   "card_layout": [
+    17.804,
+    -5.842,
+    74.621
+   ]
+  },
+  {
+   "man": "levan-nikuradze",
+   "code": "B11",
+   "price": 350,
+   "old_price": 650,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "78 × 50 × 67 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8.3 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8.3 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/levan-nikuradze-b11-1.webp",
+    "/assets/dazoge/catalog/models/levan-nikuradze-b11-2.webp",
+    "/assets/dazoge/catalog/models/levan-nikuradze-b11-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -3.93,
+     7.924,
+     44.88
+    ],
+    [
+     29.278,
+     7.455,
+     43.443
+    ],
+    [
+     58.627,
+     9.348,
+     45.848
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/levan-nikuradze-b11-card.webp",
+   "card_layout": [
+    -8.829,
+    9.455,
+    120.486
+   ]
+  },
+  {
+   "man": "levan-nikuradze",
+   "code": "C11",
+   "price": 350,
+   "old_price": 650,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "74 × 50 × 70 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/levan-nikuradze-c11-1.webp",
+    "/assets/dazoge/catalog/models/levan-nikuradze-c11-2.webp",
+    "/assets/dazoge/catalog/models/levan-nikuradze-c11-3.webp"
+   ],
+   "photo_layout": [
+    [
+     4.525,
+     7.258,
+     30.987
+    ],
+    [
+     26.31,
+     7.106,
+     46.658
+    ],
+    [
+     64.038,
+     6.182,
+     34.405
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/levan-nikuradze-c11-card.webp",
+   "card_layout": [
+    7.485,
+    9.123,
+    87.705
+   ]
+  },
+  {
+   "man": "levan-nikuradze",
+   "code": "F11",
+   "price": 275,
+   "old_price": 550,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "64 × 39 × 62 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.8 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.8 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/levan-nikuradze-f11-1.webp",
+    "/assets/dazoge/catalog/models/levan-nikuradze-f11-2.webp",
+    "/assets/dazoge/catalog/models/levan-nikuradze-f11-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -8.171,
+     -0.03,
+     52.835
+    ],
+    [
+     33.892,
+     -12.045,
+     33.051
+    ],
+    [
+     65.304,
+     -16.227,
+     33.81
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/levan-nikuradze-f11-card.webp",
+   "card_layout": [
+    -16.514,
+    7.558,
+    133.029
+   ]
+  },
+  {
+   "man": "boris-abuladze",
+   "code": "A9",
+   "price": 350,
+   "old_price": 650,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "80 × 51 × 58 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8.3 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8.3 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": "82.80%"
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/boris-abuladze-a9-1.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-a9-2.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-a9-3.webp"
+   ],
+   "photo_layout": [
+    [
+     2.386,
+     1.591,
+     33.222
+    ],
+    [
+     22.367,
+     -10.833,
+     56.095
+    ],
+    [
+     68.31,
+     8.53,
+     29.392
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/boris-abuladze-a9-card.webp",
+   "card_layout": [
+    4.693,
+    3.77,
+    90.231
+   ]
+  },
+  {
+   "man": "boris-abuladze",
+   "code": "B9",
+   "price": 350,
+   "old_price": 650,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "80 × 50 × 58 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8.1 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8.1 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/boris-abuladze-b9-1.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-b9-2.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-b9-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -1.816,
+     8.636,
+     41.0
+    ],
+    [
+     31.443,
+     5.167,
+     41.5
+    ],
+    [
+     66.905,
+     5.167,
+     32.101
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/boris-abuladze-b9-card.webp",
+   "card_layout": [
+    -6.718,
+    12.489,
+    116.264
+   ]
+  },
+  {
+   "man": "boris-abuladze",
+   "code": "C9",
+   "price": 225,
+   "old_price": 450,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "71 × 40 × 63 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.8 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.8 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/boris-abuladze-c9-1.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-c9-2.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-c9-3.webp"
+   ],
+   "photo_layout": [
+    [
+     3.253,
+     6.273,
+     31.361
+    ],
+    [
+     34.614,
+     5.712,
+     31.981
+    ],
+    [
+     67.158,
+     5.5,
+     31.703
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/boris-abuladze-c9-card.webp",
+   "card_layout": [
+    13.228,
+    10.906,
+    81.116
+   ]
+  },
+  {
+   "man": "boris-abuladze",
+   "code": "F9",
+   "price": 275,
+   "old_price": 550,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "75 × 50 × 63 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.7 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.7 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/boris-abuladze-f9-1.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-f9-2.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-f9-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -0.911,
+     -5.348,
+     37.424
+    ],
+    [
+     33.937,
+     3.591,
+     34.994
+    ],
+    [
+     66.31,
+     4.106,
+     34.557
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/boris-abuladze-f9-card.webp",
+   "card_layout": [
+    5.121,
+    4.718,
+    89.758
+   ]
+  },
+  {
+   "man": "boris-abuladze",
+   "code": "K9",
+   "price": 275,
+   "old_price": 550,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "72 × 51 × 65 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/boris-abuladze-k9-1.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-k9-2.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-k9-3.webp"
+   ],
+   "photo_layout": [
+    [
+     1.057,
+     -20.697,
+     34.867
+    ],
+    [
+     35.044,
+     -0.03,
+     33.5
+    ],
+    [
+     65.38,
+     -4.045,
+     35.987
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/boris-abuladze-k9-card.webp",
+   "card_layout": [
+    6.712,
+    -16.939,
+    96.411
+   ]
+  },
+  {
+   "man": "boris-abuladze",
+   "code": "L9",
+   "price": 200,
+   "old_price": 400,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "80 × 51 × 58 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.9 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/boris-abuladze-l9-1.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-l9-2.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-l9-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -6.399,
+     9.652,
+     53.019
+    ],
+    [
+     32.342,
+     -0.03,
+     37.437
+    ],
+    [
+     66.823,
+     8.258,
+     34.557
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/boris-abuladze-l9-card.webp",
+   "card_layout": [
+    7.967,
+    5.994,
+    86.855
+   ]
+  },
+  {
+   "man": "boris-abuladze",
+   "code": "M9",
+   "price": 225,
+   "old_price": 450,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "60 × 40 × 65 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.8 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.8 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/boris-abuladze-m9-1.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-m9-2.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-m9-3.webp"
+   ],
+   "photo_layout": [
+    [
+     4.57,
+     9.894,
+     29.652
+    ],
+    [
+     35.392,
+     6.758,
+     32.278
+    ],
+    [
+     68.734,
+     9.894,
+     32.639
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/boris-abuladze-m9-card.webp",
+   "card_layout": [
+    9.587,
+    6.497,
+    88.155
+   ]
+  },
+  {
+   "man": "boris-abuladze",
+   "code": "N9",
+   "price": 150,
+   "old_price": 300,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "44 × 40 × 63 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.2 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.2 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/boris-abuladze-n9-1.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-n9-2.webp",
+    "/assets/dazoge/catalog/models/boris-abuladze-n9-3.webp"
+   ],
+   "photo_layout": [
+    [
+     1.108,
+     -1.167,
+     37.12
+    ],
+    [
+     33.323,
+     -19.894,
+     37.108
+    ],
+    [
+     62.956,
+     -0.03,
+     37.108
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/boris-abuladze-n9-card.webp",
+   "card_layout": [
+    2.301,
+    5.539,
+    101.107
+   ]
+  },
+  {
+   "man": "prometheus",
+   "code": "A2",
+   "price": 1200,
+   "old_price": 1500,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "70 × 48 × 45 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8.5 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8.5 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/prometheus-a2-1.webp",
+    "/assets/dazoge/catalog/models/prometheus-a2-2.webp"
+   ],
+   "photo_layout": [
+    [
+     7.557,
+     -31.712,
+     44.335
+    ],
+    [
+     51.582,
+     -16.864,
+     36.133
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/prometheus-a2-card.webp",
+   "card_layout": [
+    0.933,
+    -18.087,
+    94.717
+   ]
+  },
+  {
+   "man": "prometheus",
+   "code": "B2",
+   "price": 350,
+   "old_price": 650,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "65 × 38 × 38 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.8 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.8 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/prometheus-b2-1.webp",
+    "/assets/dazoge/catalog/models/prometheus-b2-2.webp"
+   ],
+   "photo_layout": [
+    [
+     13.595,
+     -7.742,
+     35.582
+    ],
+    [
+     41.228,
+     -1.364,
+     55.57
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/prometheus-b2-card.webp",
+   "card_layout": [
+    10.612,
+    -1.222,
+    81.605
+   ]
+  },
+  {
+   "man": "prometheus",
+   "code": "C2",
+   "price": 400,
+   "old_price": 700,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "75 × 45 × 75 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/prometheus-c2-1.webp",
+    "/assets/dazoge/catalog/models/prometheus-c2-2.webp"
+   ],
+   "photo_layout": [
+    [
+     11.905,
+     6.682,
+     38.962
+    ],
+    [
+     51.209,
+     -0.985,
+     39.456
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/prometheus-c2-card.webp",
+   "card_layout": [
+    3.71,
+    10.906,
+    92.858
+   ]
+  },
+  {
+   "man": "aironplusi",
+   "code": "A1",
+   "price": 490,
+   "old_price": 790,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "55 × 44 × 44 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8.5 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8.5 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/aironplusi-a1-1.webp",
+    "/assets/dazoge/catalog/models/aironplusi-a1-2.webp",
+    "/assets/dazoge/catalog/models/aironplusi-a1-3.webp"
+   ],
+   "photo_layout": [
+    [
+     5.19,
+     -4.909,
+     27.424
+    ],
+    [
+     36.639,
+     -1.985,
+     25.152
+    ],
+    [
+     66.506,
+     -7.955,
+     26.816
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/aironplusi-a1-card.webp",
+   "card_layout": [
+    16.551,
+    2.105,
+    69.326
+   ]
+  },
+  {
+   "man": "aironplusi",
+   "code": "B1",
+   "price": 320,
+   "old_price": 620,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "54 × 40 × 31 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/aironplusi-b1-1.webp",
+    "/assets/dazoge/catalog/models/aironplusi-b1-2.webp",
+    "/assets/dazoge/catalog/models/aironplusi-b1-3.webp"
+   ],
+   "photo_layout": [
+    [
+     5.19,
+     -11.591,
+     28.848
+    ],
+    [
+     37.013,
+     -7.939,
+     26.81
+    ],
+    [
+     63.158,
+     -23.303,
+     32.601
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/aironplusi-b1-card.webp",
+   "card_layout": [
+    18.406,
+    0.784,
+    70.517
+   ]
+  },
+  {
+   "man": "aironplusi",
+   "code": "C1",
+   "price": 1690,
+   "old_price": 1990,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "54 × 40 × 31 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/aironplusi-c1-1.webp",
+    "/assets/dazoge/catalog/models/aironplusi-c1-2.webp",
+    "/assets/dazoge/catalog/models/aironplusi-c1-3.webp"
+   ],
+   "photo_layout": [
+    [
+     7.804,
+     2.985,
+     22.627
+    ],
+    [
+     38.671,
+     2.985,
+     23.494
+    ],
+    [
+     69.728,
+     -0.136,
+     26.297
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/aironplusi-c1-card.webp",
+   "card_layout": [
+    23.361,
+    9.094,
+    60.276
+   ]
+  },
+  {
+   "man": "aironplusi",
+   "code": "F1",
+   "price": 200,
+   "old_price": 400,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "35 × 50 × 50 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.1 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.1 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/aironplusi-f1-1.webp",
+    "/assets/dazoge/catalog/models/aironplusi-f1-2.webp",
+    "/assets/dazoge/catalog/models/aironplusi-f1-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -0.025,
+     -1.136,
+     34.532
+    ],
+    [
+     34.032,
+     1.091,
+     66.551
+    ],
+    [
+     65.962,
+     -2.303,
+     34.063
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/aironplusi-f1-card.webp",
+   "card_layout": [
+    7.273,
+    2.107,
+    86.155
+   ]
+  },
+  {
+   "man": "aironplusi",
+   "code": "G1",
+   "price": 660,
+   "old_price": 960,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "35 × 50 × 50 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.1 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.1 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": ""
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/aironplusi-g1-1.webp",
+    "/assets/dazoge/catalog/models/aironplusi-g1-2.webp",
+    "/assets/dazoge/catalog/models/aironplusi-g1-3.webp"
+   ],
+   "photo_layout": [
+    [
+     4.601,
+     16.773,
+     29.146
+    ],
+    [
+     36.241,
+     11.955,
+     29.949
+    ],
+    [
+     68.184,
+     11.485,
+     61.285
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/aironplusi-g1-card.webp",
+   "card_layout": [
+    8.751,
+    15.527,
+    82.116
+   ]
+  },
+  {
+   "man": "eskoes",
+   "code": "A5",
+   "price": 1000,
+   "old_price": 1300,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "88 × 46 × 64 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": "ნამწვი გაზების"
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": "მყარი საწვავი (შეშა , ბრიკეტი)"
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": "70.7 %"
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/eskoes-a5-1.webp",
+    "/assets/dazoge/catalog/models/eskoes-a5-2.webp",
+    "/assets/dazoge/catalog/models/eskoes-a5-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -3.316,
+     9.303,
+     43.804
+    ],
+    [
+     30.31,
+     8.848,
+     39.43
+    ],
+    [
+     59.051,
+     8.848,
+     44.81
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/eskoes-a5-card.webp",
+   "card_layout": [
+    -6.563,
+    12.092,
+    115.75
+   ]
+  },
+  {
+   "man": "eskoes",
+   "code": "C5",
+   "price": 1500,
+   "old_price": 1800,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "77 × 40 × 41 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": "ნამწვი გაზების"
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": "მყარი საწვავი (შეშა , ბრიკეტი)"
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/eskoes-c5-1.webp",
+    "/assets/dazoge/catalog/models/eskoes-c5-2.webp",
+    "/assets/dazoge/catalog/models/eskoes-c5-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -0.975,
+     0.136,
+     40.07
+    ],
+    [
+     32.734,
+     1.909,
+     40.07
+    ],
+    [
+     61.848,
+     1.909,
+     40.07
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/eskoes-c5-card.webp",
+   "card_layout": [
+    -4.691,
+    9.142,
+    113.186
+   ]
+  },
+  {
+   "man": "eskoes",
+   "code": "F5",
+   "price": 1150,
+   "old_price": 1450,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "83 × 47 × 68 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.5 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": "ნამწვი გაზების"
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": "მყარი საწვავი (შეშა , ბრიკეტი)"
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/eskoes-f5-1.webp",
+    "/assets/dazoge/catalog/models/eskoes-f5-2.webp",
+    "/assets/dazoge/catalog/models/eskoes-f5-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -3.108,
+     10.848,
+     41.215
+    ],
+    [
+     32.551,
+     1.955,
+     34.899
+    ],
+    [
+     63.272,
+     -0.03,
+     36.57
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/eskoes-f5-card.webp",
+   "card_layout": [
+    -9.983,
+    11.595,
+    113.395
+   ]
+  },
+  {
+   "man": "eskoes",
+   "code": "K5",
+   "price": 1900,
+   "old_price": 2200,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "71 × 90 × 45 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.1 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.1 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": "ნამწვი გაზების"
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": "მყარი საწვავი (შეშა , ბრიკეტი)"
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/eskoes-k5-1.webp",
+    "/assets/dazoge/catalog/models/eskoes-k5-2.webp",
+    "/assets/dazoge/catalog/models/eskoes-k5-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -4.044,
+     6.515,
+     46.646
+    ],
+    [
+     34.146,
+     4.015,
+     31.646
+    ],
+    [
+     61.835,
+     -0.212,
+     36.715
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/eskoes-k5-card.webp",
+   "card_layout": [
+    -11.648,
+    8.599,
+    127.546
+   ]
+  },
+  {
+   "man": "eskoes",
+   "code": "L5",
+   "price": 2200,
+   "old_price": 2500,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "90 × 70 × 57 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8.1 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8.1 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": "ნამწვი გაზების"
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": "მყარი საწვავი (შეშა , ბრიკეტი)"
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/eskoes-l5-1.webp",
+    "/assets/dazoge/catalog/models/eskoes-l5-2.webp",
+    "/assets/dazoge/catalog/models/eskoes-l5-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -0.025,
+     -0.606,
+     38.943
+    ],
+    [
+     30.532,
+     3.364,
+     38.937
+    ],
+    [
+     68.367,
+     0.0,
+     25.627
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/eskoes-l5-card.webp",
+   "card_layout": [
+    19.641,
+    7.282,
+    60.718
+   ]
+  },
+  {
+   "man": "eskoes",
+   "code": "M5",
+   "price": 1700,
+   "old_price": 2000,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "82 × 49 × 43 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.2 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.2 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": "ნამწვი გაზების"
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": "მყარი საწვავი (შეშა , ბრიკეტი)"
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/eskoes-m5-1.webp",
+    "/assets/dazoge/catalog/models/eskoes-m5-2.webp",
+    "/assets/dazoge/catalog/models/eskoes-m5-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -0.924,
+     -0.03,
+     38.297
+    ],
+    [
+     38.12,
+     4.939,
+     23.759
+    ],
+    [
+     60.481,
+     1.379,
+     37.278
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/eskoes-m5-card.webp",
+   "card_layout": [
+    17.818,
+    8.429,
+    60.834
+   ]
+  },
+  {
+   "man": "eskoes",
+   "code": "N5",
+   "price": 1900,
+   "old_price": 2200,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "113 × 52 × 43 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "8 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "8 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": "ნამწვი გაზების"
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": "მყარი საწვავი (შეშა , ბრიკეტი)"
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/eskoes-n5-1.webp",
+    "/assets/dazoge/catalog/models/eskoes-n5-2.webp",
+    "/assets/dazoge/catalog/models/eskoes-n5-3.webp"
+   ],
+   "photo_layout": [
+    [
+     -0.924,
+     -1.53,
+     39.544
+    ],
+    [
+     31.133,
+     1.379,
+     38.57
+    ],
+    [
+     69.203,
+     1.379,
+     23.506
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/eskoes-n5-card.webp",
+   "card_layout": [
+    23.777,
+    8.429,
+    56.25
+   ]
+  },
+  {
+   "man": "eskoes",
+   "code": "P5",
+   "price": 3200,
+   "old_price": 3500,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "86 × 57 × 54 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.2 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.2 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": "ნამწვი გაზების"
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": "მყარი საწვავი (შეშა , ბრიკეტი)"
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/eskoes-p5-1.webp",
+    "/assets/dazoge/catalog/models/eskoes-p5-2.webp",
+    "/assets/dazoge/catalog/models/eskoes-p5-3.webp"
+   ],
+   "photo_layout": [
+    [
+     3.259,
+     1.955,
+     34.051
+    ],
+    [
+     32.184,
+     1.955,
+     35.633
+    ],
+    [
+     69.203,
+     -0.03,
+     23.62
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/eskoes-p5-card.webp",
+   "card_layout": [
+    21.529,
+    6.414,
+    60.747
+   ]
+  },
+  {
+   "man": "eskoes",
+   "code": "ERGONOMI",
+   "price": 1100,
+   "old_price": 1400,
+   "specs": [
+    {
+     "label": "ზომა",
+     "value": "51 × 74 × 41 სმ."
+    },
+    {
+     "label": "წონა",
+     "value": ""
+    },
+    {
+     "label": "წვის კამერის ზომა",
+     "value": ""
+    },
+    {
+     "label": "სიმძლავრე ეკონომიური რეჟიმი",
+     "value": "7.2 კვტ."
+    },
+    {
+     "label": "მაქსიმალური სიმძლავრე",
+     "value": "7.2 კვტ."
+    },
+    {
+     "label": "გათბობის ფართი",
+     "value": ""
+    },
+    {
+     "label": "მუშაობის პრინციპი",
+     "value": "ნამწვი გაზების"
+    },
+    {
+     "label": "საწვავის ტიპი",
+     "value": "მყარი საწვავი (შეშა , ბრიკეტი)"
+    },
+    {
+     "label": "წვის კამერის სიღრმე",
+     "value": ""
+    },
+    {
+     "label": "ღუმელის ეფექტურობის მაჩვენებელი (მქკ)",
+     "value": ""
+    },
+    {
+     "label": "საჭმლის მოსამზადებელი კამერის ზომა",
+     "value": ""
+    }
+   ],
+   "photos": [
+    "/assets/dazoge/catalog/models/eskoes-ergonomi-1.webp",
+    "/assets/dazoge/catalog/models/eskoes-ergonomi-2.webp",
+    "/assets/dazoge/catalog/models/eskoes-ergonomi-3.webp"
+   ],
+   "photo_layout": [
+    [
+     5.095,
+     8.515,
+     32.791
+    ],
+    [
+     38.924,
+     4.621,
+     22.987
+    ],
+    [
+     63.519,
+     8.515,
+     34.633
+    ]
+   ],
+   "card_photo": "/assets/dazoge/catalog/models/eskoes-ergonomi-card.webp",
+   "card_layout": [
+    21.381,
+    11.042,
+    57.238
+   ]
+  }
+ ]
+}

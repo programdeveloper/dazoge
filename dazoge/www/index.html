@@ -1,0 +1,37 @@
+{% extends "dazoge/templates/dazoge_base.html" %}
+
+{% block dz_content %}
+<section class="dz-hero" style="background-image:url('/assets/dazoge/images/01.jpg')">
+	<div class="dz-hero-inner">
+		<h1 class="dz-hero-title">
+			<span class="dz-mark dz-mark-1">დაზოგე ტყე და</span>
+			<span class="dz-mark dz-mark-2">ფინანსები</span>
+		</h1>
+		<p class="dz-hero-sub">
+			<span>შეიძინე ენერგოეფექტური</span>
+			<span>ღუმელი თანადაფინანსებით</span>
+		</p>
+		<a class="dz-btn dz-btn-green" href="#manufacturers">დაიწყე</a>
+	</div>
+</section>
+
+<section class="dz-choose">
+	<h2 class="dz-h-display">შეარჩიე<br>სასურველი მოდელი</h2>
+	<a class="dz-chevron" href="#manufacturers" aria-label="გადადი მწარმოებლებზე">
+		<svg viewBox="0 0 136 136" aria-hidden="true"><circle cx="68" cy="68" r="68" fill="#43c13f"/><path d="M36 54 L68 86 L100 54" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg>
+	</a>
+</section>
+
+<section class="dz-manufacturers" id="manufacturers">
+	<div class="dz-wrap">
+		<div class="dz-grid dz-grid-3">
+			{% for m in manufacturers %}
+			<a class="dz-card dz-card-man" href="/manufacturers/{{ m.slug }}">
+				{% if m.card_image %}<span class="dz-card-img"><img src="{{ m.card_image }}" alt="{{ m.title }}" loading="lazy"></span>{% endif %}
+				<span class="dz-card-label">{{ m.title }}</span>
+			</a>
+			{% endfor %}
+		</div>
+	</div>
+</section>
+{% endblock %}

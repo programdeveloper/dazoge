@@ -1,0 +1,38 @@
+{% extends "dazoge/templates/dazoge_base.html" %}
+
+{% block dz_content %}
+<section class="dz-section dz-beige">
+	<div class="dz-wrap dz-narrow">
+		<h1 class="dz-h-display dz-cof-title">განაცხადის შევსება</h1>
+		<p class="dz-prose dz-center">შეავსეთ ფორმა და მწარმოებელი დაგიკავშირდებათ. თანადაფინანსების პირობები იხილეთ <a class="dz-link" href="/cofinance">თანადაფინანსების გვერდზე</a>.</p>
+
+		<form class="dz-form" id="dz-apply" novalidate data-model="{{ pre_model }}">
+			<label>სახელი, გვარი *<input name="full_name" autocomplete="name" required maxlength="140"></label>
+			<label>პირადი ნომერი * <small>(11 ციფრი)</small><input name="personal_id" inputmode="numeric" pattern="[0-9]{11}" maxlength="11" required></label>
+			<label>ტელეფონი *<input name="phone" type="tel" autocomplete="tel" required></label>
+			<label>ელფოსტა <small>(არასავალდებულო)</small><input name="email" type="email" autocomplete="email"></label>
+			<label>კატეგორია
+				<select name="category">
+					<option value="">— აირჩიეთ —</option>
+					{% for c in categories %}<option value="{{ c }}">{{ c }}</option>{% endfor %}
+				</select>
+			</label>
+			<label>მწარმოებელი
+				<select name="manufacturer" id="dz-man">
+					<option value="">— აირჩიეთ —</option>
+					{% for m in manufacturers %}<option value="{{ m.name }}">{{ m.title }}</option>{% endfor %}
+				</select>
+			</label>
+			<label>მოდელი
+				<select name="model" id="dz-model"><option value="">— ჯერ აირჩიეთ მწარმოებელი —</option></select>
+			</label>
+			<label>კომენტარი<textarea name="comment" rows="3" maxlength="1000"></textarea></label>
+			<label class="dz-check"><input type="checkbox" name="consent" value="1" required> ვეთანხმები პერსონალური მონაცემების დამუშავებას განაცხადის განხილვის მიზნით *</label>
+			<input class="dz-hp" type="text" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true">
+			<button class="dz-btn dz-btn-green" type="submit">გაგზავნა</button>
+			<p class="dz-form-msg" id="dz-msg" role="status" aria-live="polite"></p>
+		</form>
+		<script type="application/json" id="dz-models">{{ models_json | safe }}</script>
+	</div>
+</section>
+{% endblock %}
