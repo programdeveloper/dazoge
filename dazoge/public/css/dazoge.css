@@ -6,6 +6,15 @@
 	font-variation-settings:
 	"wdth" 100;
 }
+@font-face {
+    font-family: "Gilroy GEO Heavy";
+    src: url("https://db.onlinewebfonts.com/t/e8265e33dfba2c2751ec163c68553e74.eot");
+    src: url("https://db.onlinewebfonts.com/t/e8265e33dfba2c2751ec163c68553e74.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/e8265e33dfba2c2751ec163c68553e74.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/e8265e33dfba2c2751ec163c68553e74.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/e8265e33dfba2c2751ec163c68553e74.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/e8265e33dfba2c2751ec163c68553e74.svg#Gilroy GEO Heavy")format("svg");
+}
 .navbar-brand img{
 	min-height: 80px;
 }
@@ -131,7 +140,10 @@ h1{
 .choosemodel{
 	width: 400px;
 }
-
+.gallery{
+	background: white;
+	border-radius: 25px;
+}
 .oven{
 	background: white;
 	text-align: center;
@@ -143,7 +155,24 @@ h1{
 .oven img{
 	height: 380px;
 }
-
+.price_sec{
+	position: relative;
+	bottom: 0;
+}
+.price_old{
+	font-family: "Gilroy GEO Heavy";
+	font-size: 20pt;
+}
+.price{
+	background: url('/assets/dazoge/images/price.svg');
+	background-repeat: no-repeat;
+	font-size: 28pt;
+	font-family: "Gilroy GEO Heavy";
+	position: absolute;
+	right: 10px;
+	bottom: 33px;
+	scale: 1.5;
+}
 .viewoven{
 	background: url('/assets/dazoge/images/btnbg.png');
 	width: 44px;
