@@ -25,12 +25,12 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/dazoge/css/dazoge.css"
-# app_include_js = "/assets/dazoge/js/dazoge.js"
+# app_include_css = "/assets/dazoge/css/dazoge.css?v=20261210"
+# app_include_js = "/assets/dazoge/js/dazoge.js?v=20261210"
 
 # include js, css files in header of web template
-web_include_css = ["/assets/dazoge/css/dazoge.css"]
-web_include_js = ["/assets/dazoge/js/dazoge.js"]
+web_include_css = ["/assets/dazoge/css/dazoge.css?v=20261210"]
+web_include_js = ["/assets/dazoge/js/dazoge.js?v=20261210"]
 
 # include custom scss in every website theme (without file extension ".scss")
 # website_theme_scss = "dazoge/public/scss/website"
