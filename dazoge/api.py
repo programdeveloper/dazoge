@@ -8,25 +8,23 @@ CATEGORIES = ['პენსიონერი', 'გამყოფი ხაზ
 
 @frappe.whitelist(allow_guest=True)
 @rate_limit(limit=8, seconds=60 * 60)
-def submit_application(full_name=None, personal_id=None, phone=None, email=None, category=None,
+def submit_application(full_name=None, phone=None, address=None, category=None,
 		manufacturer=None, model=None, comment=None, consent=None, website_url=None):
 	"""Public form: co-financing application. Saved as a Dazoge Application (status: ახალი)."""
 	if website_url:  # honeypot field - only bots fill it in
 		return {"ok": True}
 
 	full_name = (full_name or "").strip()
-	personal_id = re.sub(r"\s+", "", personal_id or "")
 	phone = re.sub(r"[^\d+]", "", phone or "")
+	address = (address or "").strip()
 	if len(full_name) < 3 or len(full_name) > 140:
 		frappe.throw("გთხოვთ მიუთითოთ სახელი და გვარი")
-	if not re.fullmatch(r"\d{11}", personal_id):
-		frappe.throw("პირადი ნომერი უნდა შედგებოდეს 11 ციფრისგან")
 	if not re.fullmatch(r"\+?\d{9,13}", phone):
 		frappe.throw("გთხოვთ მიუთითოთ სწორი ტელეფონის ნომერი")
+	if len(address) < 3 or len(address) > 250:
+		frappe.throw("გთხოვთ მიუთითოთ მისამართი")
 	if not frappe.utils.cint(consent):
 		frappe.throw("საჭიროა თანხმობა პერსონალური მონაცემების დამუშავებაზე")
-	if email and not frappe.utils.validate_email_address(email):
-		frappe.throw("ელფოსტა არასწორია")
 	if category and category not in CATEGORIES:
 		category = None
 	if manufacturer and not frappe.db.exists("Dazoge Manufacturer", manufacturer):
@@ -36,7 +34,7 @@ def submit_application(full_name=None, personal_id=None, phone=None, email=None,
 
 	doc = frappe.get_doc({
 		"doctype": "Dazoge Application",
-		"full_name": full_name, "personal_id": personal_id, "phone": phone, "email": email or "",
+		"full_name": full_name, "phone": phone, "address": address,
 		"category": category, "manufacturer": manufacturer, "model": model,
 		"comment": (comment or "")[:1000], "consent": 1,
 	})

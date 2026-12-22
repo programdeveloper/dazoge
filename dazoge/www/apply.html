@@ -8,9 +8,8 @@
 
 		<form class="dz-form" id="dz-apply" novalidate data-model="{{ pre_model }}">
 			<label>სახელი, გვარი *<input name="full_name" autocomplete="name" required maxlength="140"></label>
-			<label>პირადი ნომერი * <small>(11 ციფრი)</small><input name="personal_id" inputmode="numeric" pattern="[0-9]{11}" maxlength="11" required></label>
 			<label>ტელეფონი *<input name="phone" type="tel" autocomplete="tel" required></label>
-			<label>ელფოსტა <small>(არასავალდებულო)</small><input name="email" type="email" autocomplete="email"></label>
+			<label>მისამართი *<input name="address" autocomplete="street-address" required maxlength="250"></label>
 			<label>კატეგორია
 				<select name="category">
 					<option value="">— აირჩიეთ —</option>

@@ -21,12 +21,6 @@
    "in_list_view": 1
   },
   {
-   "fieldname": "personal_id",
-   "fieldtype": "Data",
-   "label": "პირადი ნომერი",
-   "reqd": 1
-  },
-  {
    "fieldname": "phone",
    "fieldtype": "Data",
    "label": "ტელეფონი",
@@ -34,10 +28,10 @@
    "in_list_view": 1
   },
   {
-   "fieldname": "email",
+   "fieldname": "address",
    "fieldtype": "Data",
-   "label": "ელფოსტა",
-   "options": "Email"
+   "label": "მისამართი",
+   "reqd": 1
   },
   {
    "fieldname": "column_break_1",
