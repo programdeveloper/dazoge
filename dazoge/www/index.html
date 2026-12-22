@@ -27,6 +27,7 @@
 		<div class="dz-grid dz-grid-3">
 			{% for m in manufacturers %}
 			<a class="dz-card dz-card-man" href="/manufacturers/{{ m.slug }}">
+				{{ m.card_image }}
 				{% if m.card_image %}<span class="dz-card-img"><img src="{{ m.card_image }}" alt="{{ m.title }}" loading="lazy"></span>{% endif %}
 				<span class="dz-card-label">{{ m.title }}</span>
 			</a>
